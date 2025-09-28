@@ -1,0 +1,49 @@
+distributor_id,industry,sku,category,sales,avg_quarterly_sales,movement_category,quarter,year,total_quarter_sales,prev_quarter_sales,is_diwali,is_ganesh_chaturthi,is_gudi_padwa,is_eid,is_akshay_tritiya,is_dussehra_navratri,is_onam,is_christmas,time_idx
+DIST036,Healthcare,Adidas Running Shoes,Sports,1754.87,1700.72,Fast Moving,2,2022,1754.87,1764.7,0,0,1,0,1,0,0,0,26491
+DIST036,Healthcare,Basil Rubber Chew Toy,Pet Supplies,9233.12,10800.74,Slow Moving,1,2021,9233.12,19066.0,0,0,1,0,0,0,0,0,26685
+DIST036,Healthcare,Basil Rubber Chew Toy,Pet Supplies,11393.31,10800.74,Slow Moving,2,2021,11393.31,9233.12,0,0,1,1,1,0,0,0,26686
+DIST036,Healthcare,Berger Easy Clean,Paint and ancillaries,4230.75,8913.79,Slow Moving,1,2021,4230.75,5652.51,0,0,1,0,0,0,0,0,26753
+DIST036,Healthcare,Berger Easy Clean,Paint and ancillaries,9346.41,8913.79,Fast Moving,2,2021,9346.41,4230.75,0,0,1,1,1,0,0,0,26754
+DIST036,Healthcare,Borosil Glass Set,Home Goods,1812.17,2770.72,Medium,1,2021,1812.17,3075.9,0,0,1,0,0,0,0,0,27167
+DIST036,Healthcare,Bosch Wiper Blades,Automotive,6992.96,6474.21,Medium,2,2021,6992.96,5295.92,0,0,1,1,1,0,0,0,27123
+DIST036,Healthcare,Carrom Board Full Size,Toys,2234.24,5188.35,Fast Moving,1,2021,2234.24,5717.3,0,0,1,0,0,0,0,0,26869
+DIST036,Healthcare,Cello Finesse Dinner Set,Home Goods,1992.81,2944.2,Medium,1,2021,1992.81,3755.79,0,0,1,0,0,0,0,0,26707
+DIST036,Healthcare,Cello Finesse Dinner Set,Home Goods,2330.11,2944.2,Fast Moving,1,2022,2330.11,4746.66,0,0,1,1,0,0,0,0,26711
+DIST036,Healthcare,Cetaphil Gentle Skin Cleanser,Health,2819.25,4301.95,Fast Moving,2,2022,2819.25,2615.59,0,0,1,0,1,0,0,0,27012
+DIST036,Healthcare,Columbia Hiking Backpack,Sports,5634.95,7917.89,Medium,1,2022,5634.95,11494.83,0,0,1,1,0,0,0,0,27310
+DIST036,Healthcare,Ensure Protein Powder,Health,8896.0,6692.47,Slow Moving,2,2022,8896.0,7325.91,0,0,1,0,1,0,0,0,26398
+DIST036,Healthcare,Exide Battery 65Ah,Automotive,33114.12,36472.36,Fast Moving,1,2022,33114.12,69930.74,0,0,1,1,0,0,0,0,27034
+DIST036,Healthcare,Exide Battery 65Ah,Automotive,44848.66,36472.36,Medium,2,2021,44848.66,33429.55,0,0,1,1,1,0,0,0,27031
+DIST036,Healthcare,Hasbro Gaming Jenga,Toys,450.86,845.34,Medium,1,2022,450.86,956.84,0,0,1,1,0,0,0,0,26601
+DIST036,Healthcare,Hot Wheels 5-Car Pack,Toys,2571.86,5502.54,Slow Moving,1,2021,2571.86,5194.86,0,0,1,0,0,0,0,0,27377
+DIST036,Healthcare,Hot Wheels 5-Car Pack,Toys,2611.32,5502.54,Medium,2,2022,2611.32,2623.11,0,0,1,0,1,0,0,0,27382
+DIST036,Healthcare,Hot Wheels 5-Car Pack,Toys,3165.34,5502.54,Medium,2,2021,3165.34,2571.86,0,0,1,1,1,0,0,0,27378
+DIST036,Healthcare,Kong Classic Dog Toy,Pet Supplies,7126.74,7035.35,Medium,1,2022,7126.74,12050.15,0,0,1,1,0,0,0,0,27264
+DIST036,Healthcare,Kong Classic Dog Toy,Pet Supplies,8538.84,7035.35,Medium,2,2022,8538.84,7126.74,0,0,1,0,1,0,0,0,27265
+DIST036,Healthcare,MDH Garam Masala,Food,4726.09,6345.93,Fast Moving,2,2022,4726.09,9533.64,0,0,1,0,1,0,0,0,26645
+DIST036,Healthcare,MTR Breakfast Mix,Food,731.49,640.46,Fast Moving,1,2022,731.49,982.27,0,0,1,1,0,0,0,0,26940
+DIST036,Healthcare,MTR Breakfast Mix,Food,802.16,640.46,Fast Moving,2,2021,802.16,1355.4,0,0,1,1,1,0,0,0,26937
+DIST036,Healthcare,Olay Total Effects Day Cream,Beauty,882.38,2151.41,Slow Moving,2,2022,882.38,873.53,0,0,1,0,1,0,0,0,26306
+DIST036,Healthcare,Parker Vector Fountain Pen,Office Supplies,9056.97,13816.22,Medium,1,2022,9056.97,12495.6,0,0,1,1,0,0,0,0,27333
+DIST036,Healthcare,Parker Vector Fountain Pen,Office Supplies,8174.38,13816.22,Medium,2,2021,8174.38,7118.6,0,0,1,1,1,0,0,0,27331
+DIST036,Healthcare,Patanjali Ashwagandha,Health,2395.16,3786.83,Slow Moving,2,2022,2395.16,2129.64,0,0,1,0,1,0,0,0,27103
+DIST036,Healthcare,Pedigree Adult Dog Food 10kg,Pet Supplies,3795.17,4920.06,Slow Moving,1,2021,3795.17,7179.91,0,0,1,0,0,0,0,0,26510
+DIST036,Healthcare,Pigeon Favorite Electric Kettle,Home Goods,8071.45,6581.96,Slow Moving,1,2022,8071.45,13972.85,0,0,1,1,0,0,0,0,26329
+DIST036,Healthcare,Pigeon Favorite Electric Kettle,Home Goods,8435.73,6581.96,Slow Moving,2,2021,8435.73,4833.24,0,0,1,1,1,0,0,0,26326
+DIST036,Healthcare,Revital H Capsules,Health,5615.86,9972.53,Slow Moving,1,2022,5615.86,10138.44,0,0,1,1,0,0,0,0,26896
+DIST036,Healthcare,Revital H Capsules,Health,6993.31,9972.53,Slow Moving,2,2022,6993.31,5615.86,0,0,1,0,1,0,0,0,26897
+DIST036,Healthcare,SG Cricket Ball Set,Sports,4950.61,8729.29,Medium,1,2021,4950.61,11079.55,0,0,1,0,0,0,0,0,27052
+DIST036,Healthcare,SG Cricket Ball Set,Sports,4219.5,8729.29,Medium,1,2022,4219.5,9947.54,0,0,1,1,0,0,0,0,27056
+DIST036,Healthcare,Scotch Magic Tape,Office Supplies,3712.04,4473.52,Fast Moving,1,2021,3712.04,8172.71,0,0,1,0,0,0,0,0,26847
+DIST036,Healthcare,Scotch Magic Tape,Office Supplies,4812.0,4473.52,Slow Moving,2,2022,4812.0,3673.48,0,0,1,0,1,0,0,0,26851
+DIST036,Healthcare,Supradyn Multivitamin Tablets,Health,2248.78,3263.81,Slow Moving,1,2021,2248.78,4497.73,0,0,1,0,0,0,0,0,27144
+DIST036,Healthcare,Supreme Plastic Chair Set,Home Goods,2230.66,2453.24,Fast Moving,1,2022,2230.66,4381.4,0,0,1,1,0,0,0,0,26803
+DIST036,Healthcare,Supreme Plastic Chair Set,Home Goods,2913.6,2453.24,Medium,2,2021,2913.6,1922.43,0,0,1,1,1,0,0,0,26800
+DIST036,Healthcare,Tata Salt 1kg,Food,1983.12,2968.99,Slow Moving,1,2022,1983.12,2869.59,0,0,1,1,0,0,0,0,26420
+DIST036,Healthcare,Tata Salt 1kg,Food,2832.74,2968.99,Slow Moving,2,2021,2832.74,2095.81,0,0,1,1,1,0,0,0,26417
+DIST036,Healthcare,Vaseline Body Lotion,Beauty,1414.65,3547.06,Medium,2,2021,1414.65,1075.76,0,0,1,1,1,0,0,0,26960
+DIST036,Healthcare,Vaseline Body Lotion,Beauty,1263.09,3547.06,Slow Moving,2,2022,1263.09,1057.91,0,0,1,0,1,0,0,0,26964
+DIST036,Healthcare,Whiskas Cat Food Tuna 7kg,Pet Supplies,1851.53,1685.14,Medium,2,2022,1851.53,1357.04,0,0,1,0,1,0,0,0,26736
+DIST036,Healthcare,Xbox Series X,Toys,4420.41,9659.16,Slow Moving,2,2022,4420.41,3701.42,0,0,1,0,1,0,0,0,27242
+DIST036,Healthcare,Yamaha Bike Oil 10W-40,Automotive,6080.7,5202.68,Slow Moving,1,2022,6080.7,12508.54,0,0,1,1,0,0,0,0,27195
+DIST036,Healthcare,Yamaha Bike Oil 10W-40,Automotive,7695.38,5202.68,Fast Moving,2,2022,7695.38,6080.7,0,0,1,0,1,0,0,0,27196
